@@ -1,0 +1,111 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Tech@Home Climate",
+        "description": "Surveillance passive. Étiquetez les entités climate puis configurez les systèmes dans les options."
+      }
+    },
+    "abort": {
+      "already_configured": "Déjà configuré"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Tech@Home Climate",
+        "menu_options": {
+          "add": "Ajouter un système",
+          "edit": "Modifier un système",
+          "remove": "Supprimer un système",
+          "finish": "Enregistrer"
+        }
+      },
+      "edit": {
+        "title": "Modifier un système",
+        "data": {
+          "system": "Nom"
+        }
+      },
+      "remove": {
+        "title": "Supprimer un système",
+        "data": {
+          "system": "Nom"
+        }
+      },
+      "system": {
+        "title": "Tech@Home Climate",
+        "data": {
+          "name": "Nom",
+          "label_id": "Label",
+          "icon": "Icône",
+          "show_active_count": "Afficher les zones actives",
+          "order": "Ordre"
+        }
+      }
+    },
+    "error": {
+      "empty_name": "Saisissez un nom",
+      "missing_label": "Label inexistant",
+      "duplicate_label": "Label déjà utilisé",
+      "duplicate_name": "Nom déjà utilisé"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "total": {
+        "name": "Total"
+      },
+      "enabled": {
+        "name": "Activées"
+      },
+      "active": {
+        "name": "Actives"
+      },
+      "heating": {
+        "name": "Chauffage"
+      },
+      "cooling": {
+        "name": "Refroidissement"
+      },
+      "drying": {
+        "name": "Déshumidification"
+      },
+      "fan": {
+        "name": "Ventilation"
+      },
+      "defrosting": {
+        "name": "Dégivrage"
+      },
+      "preheating": {
+        "name": "Préchauffage"
+      },
+      "idle": {
+        "name": "En attente"
+      },
+      "off": {
+        "name": "Arrêtées"
+      },
+      "unavailable": {
+        "name": "Indisponibles"
+      },
+      "unknown_action": {
+        "name": "Activité inconnue"
+      },
+      "mode": {
+        "name": "Mode"
+      },
+      "status": {
+        "name": "État"
+      },
+      "availability_percentage": {
+        "name": "Disponibilité"
+      }
+    },
+    "binary_sensor": {
+      "active": {
+        "name": "Activité confirmée"
+      }
+    }
+  }
+}

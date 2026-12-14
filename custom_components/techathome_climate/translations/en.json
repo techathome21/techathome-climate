@@ -1,0 +1,111 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Tech@Home Climate",
+        "description": "Add passive HVAC monitoring. Create labels on climate entities, then configure systems in Options."
+      }
+    },
+    "abort": {
+      "already_configured": "Already configured"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Tech@Home Climate",
+        "menu_options": {
+          "add": "Add system",
+          "edit": "Edit system",
+          "remove": "Remove system",
+          "finish": "Save changes"
+        }
+      },
+      "edit": {
+        "title": "Edit system",
+        "data": {
+          "system": "Name"
+        }
+      },
+      "remove": {
+        "title": "Remove system",
+        "data": {
+          "system": "Name"
+        }
+      },
+      "system": {
+        "title": "Tech@Home Climate",
+        "data": {
+          "name": "Name",
+          "label_id": "Label",
+          "icon": "Icon",
+          "show_active_count": "Show active zones",
+          "order": "Display order"
+        }
+      }
+    },
+    "error": {
+      "empty_name": "Enter a name",
+      "missing_label": "Label no longer exists",
+      "duplicate_label": "Label already used",
+      "duplicate_name": "Name already used"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "total": {
+        "name": "Total"
+      },
+      "enabled": {
+        "name": "Enabled"
+      },
+      "active": {
+        "name": "Active"
+      },
+      "heating": {
+        "name": "Heating"
+      },
+      "cooling": {
+        "name": "Cooling"
+      },
+      "drying": {
+        "name": "Drying"
+      },
+      "fan": {
+        "name": "Fan"
+      },
+      "defrosting": {
+        "name": "Defrosting"
+      },
+      "preheating": {
+        "name": "Preheating"
+      },
+      "idle": {
+        "name": "Idle"
+      },
+      "off": {
+        "name": "Off"
+      },
+      "unavailable": {
+        "name": "Unavailable"
+      },
+      "unknown_action": {
+        "name": "Unknown activity"
+      },
+      "mode": {
+        "name": "Mode"
+      },
+      "status": {
+        "name": "Status"
+      },
+      "availability_percentage": {
+        "name": "Availability"
+      }
+    },
+    "binary_sensor": {
+      "active": {
+        "name": "Activity confirmed"
+      }
+    }
+  }
+}
