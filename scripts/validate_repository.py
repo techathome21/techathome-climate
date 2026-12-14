@@ -28,10 +28,13 @@ def main() -> None:
     init_text = (INTEGRATION / "__init__.py").read_text(encoding="utf-8")
 
     assert manifest["domain"] == INTEGRATION.name
-    assert manifest["version"] == "1.0.0"
-    assert 'VERSION = "1.0.0"' in init_text
+    assert list(manifest) == ["domain", "name", *sorted(set(manifest) - {"domain", "name"})]
+    assert manifest["version"] == "1.0.1"
+    assert 'VERSION = "1.0.1"' in init_text
+    assert manifest["issue_tracker"] == "https://github.com/techathome21/techathome-climate/issues"
     assert hacs["homeassistant"] == "2026.11.0"
     assert manifest["requirements"] == []
+    assert (ROOT / "LICENSE").read_text(encoding="utf-8").startswith("MIT License\n")
 
     strings = documents[INTEGRATION / "strings.json"]
     for language in ("pt", "en", "fr"):

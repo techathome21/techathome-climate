@@ -5,7 +5,7 @@ from homeassistant.helpers.event import async_track_state_change_event
 from .model import summarize, presentation, METRICS
 
 DOMAIN = "techathome_climate"
-VERSION = "1.0.0"
+VERSION = "1.0.1"
 PLATFORMS = ["sensor","binary_sensor"]
 
 async def async_setup_entry(hass, entry):

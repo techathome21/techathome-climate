@@ -1,5 +1,23 @@
 # Changelog
 
+## 1.0.1 — HACS & Hassfest Compliance (2026-12-14)
+
+### Português
+
+- Adicionada a licença MIT autorizada para Tech@Home Climate.
+- Corrigida a ordem canónica das chaves do manifest e atualizada a versão declarada para 1.0.1.
+- Metadata GitHub preparada para validação HACS: descrição, Issues e tópicos.
+- Documentação bilingue atualizada para distinguir validação estrutural, instalação por repositório personalizado e catálogo oficial HACS.
+- Sem alterações aos motores de agregação, descoberta, eventos, estados ou contratos de entidades.
+
+### English
+
+- Added the authorized MIT License for Tech@Home Climate.
+- Corrected canonical manifest key ordering and updated the declared version to 1.0.1.
+- Prepared GitHub metadata for HACS validation: description, Issues, and topics.
+- Updated bilingual documentation to distinguish structural validation, custom-repository installation, and the default HACS catalog.
+- No changes to aggregation, discovery, event handling, state semantics, or entity contracts.
+
 ## 1.0.0 — Stable (2026-12-14)
 
 ### Português

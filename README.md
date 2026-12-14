@@ -2,7 +2,7 @@
 
 Read-only Home Assistant custom integration for automatic HVAC monitoring by configurable system rather than by room.
 
-**Version:** 1.0.0 · **State:** Stable · **Declared minimum:** Home Assistant 2026.11.0
+**Version:** 1.0.1 · **State:** Stable · **Declared minimum:** Home Assistant 2026.11.0 · **License:** MIT
 
 ## Português
 
@@ -37,7 +37,7 @@ Principais funcionalidades:
 3. Instale **Tech@Home Climate** e reinicie o Home Assistant.
 4. Aceda a **Definições → Dispositivos e Serviços → Adicionar integração** e selecione **Tech@Home Climate**.
 
-O repositório inclui metadados HACS, mas não pertence ao catálogo oficial HACS. A instalação desta release através do HACS permanece por confirmar no LAB.
+O repositório inclui metadados HACS e é validado estruturalmente pelo workflow HACS, mas não pertence ao catálogo oficial HACS. A instalação desta release como repositório personalizado permanece por confirmar num Home Assistant real no LAB.
 
 ### Instalação manual, atualização e rollback
 
@@ -95,7 +95,11 @@ Ative `climate_auto: true`. O Home Card descobre sistemas pelos atributos, apres
 
 Confirme que as etiquetas existem e estão aplicadas diretamente às entidades corretas. Verifique `label_missing`, `conflicts`, `members`, `unknown_action`, `unavailable` e `availability_percentage`. Procure `techathome_climate` nos registos e recarregue a integração após alterações inesperadas.
 
-A instalação HACS, todo o ciclo de vida de etiquetas e sistemas, reinícios, conflitos em ambiente real, instalações maiores e testes automatizados completos dentro do Home Assistant não foram todos verificados. A versão mínima declarada é uma baseline proposta. Consulte [CHANGELOG.md](CHANGELOG.md), [LAB_TEST_PLAN.md](LAB_TEST_PLAN.md) e [LAB_VALIDATION_1.0.0.md](LAB_VALIDATION_1.0.0.md).
+A instalação real através do HACS, todo o ciclo de vida de etiquetas e sistemas, reinícios, conflitos em ambiente real, instalações maiores e testes automatizados completos dentro do Home Assistant não foram todos verificados. A versão mínima declarada é uma baseline proposta. Consulte [CHANGELOG.md](CHANGELOG.md), [RELEASE_NOTES.md](RELEASE_NOTES.md), [LAB_TEST_PLAN.md](LAB_TEST_PLAN.md) e [LAB_VALIDATION_1.0.0.md](LAB_VALIDATION_1.0.0.md).
+
+### Licença
+
+Tech@Home Climate é distribuído sob a [licença MIT](LICENSE).
 
 ## English
 
@@ -123,7 +127,7 @@ Key features:
 3. Install **Tech@Home Climate** and restart Home Assistant.
 4. Go to **Settings → Devices & services → Add integration** and select **Tech@Home Climate**.
 
-The repository includes HACS metadata but is not part of the default HACS catalog. Installing this release through HACS remains a LAB verification step.
+The repository includes HACS metadata and is structurally validated by the HACS workflow, but it is not part of the default HACS catalog. Installing this release as a custom repository on a real Home Assistant instance remains a LAB verification step.
 
 ### Manual installation, update, and rollback
 
@@ -181,4 +185,8 @@ Enable `climate_auto: true`. Home Card discovers systems through attributes, pre
 
 Verify that labels exist and are applied directly to the intended entities. Inspect `label_missing`, `conflicts`, `members`, `unknown_action`, `unavailable`, and `availability_percentage`. Search logs for `techathome_climate` and reload the integration after unexpected changes.
 
-HACS installation, the complete system/label lifecycle, restarts, live conflict behavior, larger installations, and full automated Home Assistant integration tests have not all been verified. The declared minimum version is a proposed baseline. See [CHANGELOG.md](CHANGELOG.md), [LAB_TEST_PLAN.md](LAB_TEST_PLAN.md), and [LAB_VALIDATION_1.0.0.md](LAB_VALIDATION_1.0.0.md).
+Real HACS installation, the complete system/label lifecycle, restarts, live conflict behavior, larger installations, and full automated Home Assistant integration tests have not all been verified. The declared minimum version is a proposed baseline. See [CHANGELOG.md](CHANGELOG.md), [RELEASE_NOTES.md](RELEASE_NOTES.md), [LAB_TEST_PLAN.md](LAB_TEST_PLAN.md), and [LAB_VALIDATION_1.0.0.md](LAB_VALIDATION_1.0.0.md).
+
+### License
+
+Tech@Home Climate is distributed under the [MIT License](LICENSE).
