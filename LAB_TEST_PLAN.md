@@ -12,4 +12,4 @@
 - CL11 Restart and options reload; no duplicate listeners/entities.
 - CL12 Coexistence with TTCE, Lighting, Covers; no control calls.
 - CL13 Home Card integration (future V0.2.4).
-All HA cases pending. Model tests included but not executed by the GitHub connector.
+Execution status is recorded in [LAB_VALIDATION_1.0.0.md](LAB_VALIDATION_1.0.0.md). Model tests included but not executed by the GitHub connector. CL13 refers to Home Card V0.2.4, now accepted in LAB.
